@@ -1,0 +1,20 @@
+{
+  "name": "academic-project-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Academic Project Management (APM) - React + Python Flask + MySQL + Firebase Phone OTP",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"server_flask\\.venv\\Scripts\\python.exe server_flask\\run.py\" \"npm --prefix client run dev\"",
+    "dev:flask": "server_flask\\.venv\\Scripts\\python.exe server_flask\\run.py",
+    "dev:node": "concurrently -n API,WEB -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "test": "server_flask\\.venv\\Scripts\\python.exe -m pytest server_flask\\tests -v",
+    "test:node": "npm --prefix server test",
+    "db:init": "npm --prefix server run db:init",
+    "create-teacher": "server_flask\\.venv\\Scripts\\flask.exe --app server_flask\\run.py create-teacher",
+    "create-admin": "server_flask\\.venv\\Scripts\\flask.exe --app server_flask\\run.py create-admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

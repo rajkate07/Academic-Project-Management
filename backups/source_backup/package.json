@@ -1,0 +1,17 @@
+{
+  "name": "academic-project-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Academic Project Management (APM) - React + Node.js/Express + MySQL + Firebase Phone OTP",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "db:init": "npm --prefix server run db:init",
+    "create-teacher": "npm --prefix server run create-teacher",
+    "create-admin": "npm --prefix server run create-admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,2493 @@
+{
+  "exported_at": "2026-12-09T06:24:00.705Z",
+  "database": "apm_db",
+  "tables": {
+    "audit_logs": [
+      {
+        "id": 1,
+        "actor_id": 7,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 7,
+        "details": {
+          "email": "prof_690661@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:31"
+      },
+      {
+        "id": 2,
+        "actor_id": 6,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 7,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:31"
+      },
+      {
+        "id": 3,
+        "actor_id": 7,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 8,
+        "details": {
+          "email": "student1_690661@college.edu",
+          "rollNumber": "R6906611"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:31"
+      },
+      {
+        "id": 4,
+        "actor_id": 7,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 9,
+        "details": {
+          "email": "student2_690661@college.edu",
+          "rollNumber": "R6906612"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:32"
+      },
+      {
+        "id": 5,
+        "actor_id": 8,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 8,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:32"
+      },
+      {
+        "id": 6,
+        "actor_id": 7,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 7,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:32"
+      },
+      {
+        "id": 7,
+        "actor_id": 7,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 9,
+        "details": {
+          "student_email": "student2_690661@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 00:21:32"
+      },
+      {
+        "id": 8,
+        "actor_id": 3,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 3,
+        "details": null,
+        "ip_address": "::1",
+        "created_at": "2026-12-01 00:23:16"
+      },
+      {
+        "id": 9,
+        "actor_id": 10,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 10,
+        "details": {
+          "email": "rajeshgawali@sinhgad.edu",
+          "department": "MCA"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 00:27:20"
+      },
+      {
+        "id": 10,
+        "actor_id": 11,
+        "action": "initial_admin_setup",
+        "target_type": "user",
+        "target_id": 11,
+        "details": {
+          "email": "admin@gmail.com"
+        },
+        "ip_address": null,
+        "created_at": "2026-12-01 00:35:46"
+      },
+      {
+        "id": 11,
+        "actor_id": 11,
+        "action": "faculty_status_changed_to_suspended",
+        "target_type": "user",
+        "target_id": 7,
+        "details": {
+          "new_status": "suspended",
+          "previous_status": "approved"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 00:37:12"
+      },
+      {
+        "id": 12,
+        "actor_id": 11,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 10,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 00:38:10"
+      },
+      {
+        "id": 13,
+        "actor_id": 10,
+        "action": "teacher_deleted_student",
+        "target_type": "user",
+        "target_id": 8,
+        "details": {
+          "full_name": "Alice Smith",
+          "roll_number": "R6906611"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 00:52:06"
+      },
+      {
+        "id": 14,
+        "actor_id": 11,
+        "action": "faculty_status_changed_to_rejected",
+        "target_type": "user",
+        "target_id": 7,
+        "details": {
+          "new_status": "rejected",
+          "previous_status": "suspended"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 20:46:37"
+      },
+      {
+        "id": 15,
+        "actor_id": 13,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 13,
+        "details": {
+          "email": "prof_837557@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:17"
+      },
+      {
+        "id": 16,
+        "actor_id": 12,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 13,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:17"
+      },
+      {
+        "id": 17,
+        "actor_id": 13,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 14,
+        "details": {
+          "email": "student1_837557@college.edu",
+          "rollNumber": "R8375571"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 18,
+        "actor_id": 13,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 15,
+        "details": {
+          "email": "student2_837557@college.edu",
+          "rollNumber": "R8375572"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 19,
+        "actor_id": 14,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 14,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 20,
+        "actor_id": 13,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 13,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 21,
+        "actor_id": 13,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 15,
+        "details": {
+          "student_email": "student2_837557@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 22,
+        "actor_id": 13,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 4,
+        "details": {
+          "project_code": "APM-2026-0004",
+          "removed_student_ids": [
+            14,
+            15
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 23,
+        "actor_id": 13,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 4,
+        "details": {
+          "title": "AI Autonomous Drone Platform 837557",
+          "project_code": "APM-2026-0004"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 20:57:18"
+      },
+      {
+        "id": 24,
+        "actor_id": 1,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 2,
+        "details": {
+          "title": "Complaint Management System",
+          "project_code": "APM-2026-0002"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 21:03:55"
+      },
+      {
+        "id": 25,
+        "actor_id": 10,
+        "action": "teacher_deleted_student",
+        "target_type": "user",
+        "target_id": 9,
+        "details": {
+          "full_name": "Bob Jones",
+          "roll_number": "R6906612"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 21:05:04"
+      },
+      {
+        "id": 26,
+        "actor_id": 3,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 3,
+        "details": null,
+        "ip_address": "::1",
+        "created_at": "2026-12-01 21:08:19"
+      },
+      {
+        "id": 27,
+        "actor_id": 17,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 17,
+        "details": {
+          "email": "prof_597234@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:57"
+      },
+      {
+        "id": 28,
+        "actor_id": 16,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 17,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:57"
+      },
+      {
+        "id": 29,
+        "actor_id": 17,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 18,
+        "details": {
+          "email": "student1_597234@college.edu",
+          "rollNumber": "R5972341"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:57"
+      },
+      {
+        "id": 30,
+        "actor_id": 17,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 19,
+        "details": {
+          "email": "student2_597234@college.edu",
+          "rollNumber": "R5972342"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:57"
+      },
+      {
+        "id": 31,
+        "actor_id": 18,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 18,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 32,
+        "actor_id": 17,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 17,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 33,
+        "actor_id": 17,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 19,
+        "details": {
+          "student_email": "student2_597234@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 34,
+        "actor_id": 17,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 6,
+        "details": {
+          "project_code": "APM-2026-0005",
+          "removed_student_ids": [
+            18,
+            19
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 35,
+        "actor_id": 17,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 6,
+        "details": {
+          "title": "AI Autonomous Drone Platform 597234",
+          "project_code": "APM-2026-0005"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 36,
+        "actor_id": 16,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 17,
+        "details": {
+          "email": "prof_597234@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 21:09:58"
+      },
+      {
+        "id": 37,
+        "actor_id": 11,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 7,
+        "details": {
+          "email": "prof_690661@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-01 21:11:05"
+      },
+      {
+        "id": 38,
+        "actor_id": 33,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 33,
+        "details": {
+          "email": "prof_177372@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:37"
+      },
+      {
+        "id": 39,
+        "actor_id": 29,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 34,
+        "details": {
+          "email": "kiran_17758824@college.edu",
+          "rollNumber": "mca_17758824_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:37"
+      },
+      {
+        "id": 40,
+        "actor_id": 24,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 33,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:37"
+      },
+      {
+        "id": 41,
+        "actor_id": 33,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 47,
+        "details": {
+          "email": "student1_177372@college.edu",
+          "rollNumber": "R1773721"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:37"
+      },
+      {
+        "id": 42,
+        "actor_id": 33,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 52,
+        "details": {
+          "email": "student2_177372@college.edu",
+          "rollNumber": "R1773722"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 43,
+        "actor_id": 47,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 47,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 44,
+        "actor_id": 33,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 33,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 45,
+        "actor_id": 33,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 52,
+        "details": {
+          "student_email": "student2_177372@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 46,
+        "actor_id": 33,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 12,
+        "details": {
+          "project_code": "APM-2026-0006",
+          "removed_student_ids": [
+            47,
+            52
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 47,
+        "actor_id": 33,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 12,
+        "details": {
+          "title": "AI Autonomous Drone Platform 177372",
+          "project_code": "APM-2026-0006"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 48,
+        "actor_id": 24,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 33,
+        "details": {
+          "email": "prof_177372@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-01 22:09:38"
+      },
+      {
+        "id": 49,
+        "actor_id": 1,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 53,
+        "details": {
+          "email": "gaikwadrushikesh557@gmail.com",
+          "rollNumber": "26129"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-02 10:05:26"
+      },
+      {
+        "id": 50,
+        "actor_id": 53,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 53,
+        "details": null,
+        "ip_address": "::1",
+        "created_at": "2026-12-02 10:06:54"
+      },
+      {
+        "id": 51,
+        "actor_id": 11,
+        "action": "admin_created_faculty",
+        "target_type": "user",
+        "target_id": 54,
+        "details": {
+          "email": "navnath@gmail.com",
+          "department": "MCA"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-02 11:04:54"
+      },
+      {
+        "id": 52,
+        "actor_id": 54,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 55,
+        "details": {
+          "email": "divekarshreya@gmail.com",
+          "rollNumber": "26235"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-02 11:07:16"
+      },
+      {
+        "id": 53,
+        "actor_id": 55,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 55,
+        "details": null,
+        "ip_address": "::1",
+        "created_at": "2026-12-02 11:08:13"
+      },
+      {
+        "id": 54,
+        "actor_id": 65,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 69,
+        "details": {
+          "email": "kiran_44464379@college.edu",
+          "rollNumber": "mca_44464379_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:24"
+      },
+      {
+        "id": 55,
+        "actor_id": 70,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 70,
+        "details": {
+          "email": "prof_444168@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:24"
+      },
+      {
+        "id": 56,
+        "actor_id": 60,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 70,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:25"
+      },
+      {
+        "id": 57,
+        "actor_id": 70,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 83,
+        "details": {
+          "email": "student1_444168@college.edu",
+          "rollNumber": "R4441681"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:25"
+      },
+      {
+        "id": 58,
+        "actor_id": 70,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 88,
+        "details": {
+          "email": "student2_444168@college.edu",
+          "rollNumber": "R4441682"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:25"
+      },
+      {
+        "id": 59,
+        "actor_id": 83,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 83,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 60,
+        "actor_id": 70,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 70,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 61,
+        "actor_id": 70,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 88,
+        "details": {
+          "student_email": "student2_444168@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 62,
+        "actor_id": 70,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 19,
+        "details": {
+          "project_code": "APM-2026-0008",
+          "removed_student_ids": [
+            83,
+            88
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 63,
+        "actor_id": 70,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 19,
+        "details": {
+          "title": "AI Autonomous Drone Platform 444168",
+          "project_code": "APM-2026-0008"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 64,
+        "actor_id": 60,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 70,
+        "details": {
+          "email": "prof_444168@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 11:17:26"
+      },
+      {
+        "id": 65,
+        "actor_id": 106,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 106,
+        "details": {
+          "email": "prof_428119@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 66,
+        "actor_id": 102,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 107,
+        "details": {
+          "email": "kiran_42839332@college.edu",
+          "rollNumber": "mca_42839332_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 67,
+        "actor_id": 90,
+        "action": "stage_submission_changes_requested",
+        "target_type": "stage_submission",
+        "target_id": 1,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 92
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 68,
+        "actor_id": 97,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 106,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 69,
+        "actor_id": 90,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 2,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 92
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 70,
+        "actor_id": 106,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 120,
+        "details": {
+          "email": "student1_428119@college.edu",
+          "rollNumber": "R4281191"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 71,
+        "actor_id": 106,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 125,
+        "details": {
+          "email": "student2_428119@college.edu",
+          "rollNumber": "R4281192"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:08"
+      },
+      {
+        "id": 72,
+        "actor_id": 120,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 120,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 73,
+        "actor_id": 106,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 106,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 74,
+        "actor_id": 106,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 125,
+        "details": {
+          "student_email": "student2_428119@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 75,
+        "actor_id": 106,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 25,
+        "details": {
+          "project_code": "APM-2026-0008",
+          "removed_student_ids": [
+            120,
+            125
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 76,
+        "actor_id": 106,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 25,
+        "details": {
+          "title": "AI Autonomous Drone Platform 428119",
+          "project_code": "APM-2026-0008"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 77,
+        "actor_id": 97,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 106,
+        "details": {
+          "email": "prof_428119@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-02 22:07:09"
+      },
+      {
+        "id": 78,
+        "actor_id": 1,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 3,
+        "details": {
+          "stage_name": "Project Selection",
+          "student_id": 53
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-02 22:16:36"
+      },
+      {
+        "id": 79,
+        "actor_id": 1,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 4,
+        "details": {
+          "stage_name": "Project Selection",
+          "student_id": 4
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-02 22:35:39"
+      },
+      {
+        "id": 80,
+        "actor_id": 1,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 5,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 53
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-04 13:30:40"
+      },
+      {
+        "id": 81,
+        "actor_id": 143,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 143,
+        "details": {
+          "email": "prof_776492@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 82,
+        "actor_id": 139,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 144,
+        "details": {
+          "email": "kiran_77703386@college.edu",
+          "rollNumber": "mca_77703386_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 83,
+        "actor_id": 126,
+        "action": "stage_submission_changes_requested",
+        "target_type": "stage_submission",
+        "target_id": 6,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 128
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 84,
+        "actor_id": 126,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 7,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 128
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 85,
+        "actor_id": 134,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 143,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 86,
+        "actor_id": 143,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 157,
+        "details": {
+          "email": "student1_776492@college.edu",
+          "rollNumber": "R7764921"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 87,
+        "actor_id": 143,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 162,
+        "details": {
+          "email": "student2_776492@college.edu",
+          "rollNumber": "R7764922"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:37"
+      },
+      {
+        "id": 88,
+        "actor_id": 157,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 157,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 89,
+        "actor_id": 143,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 143,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 90,
+        "actor_id": 143,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 162,
+        "details": {
+          "student_email": "student2_776492@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 91,
+        "actor_id": 143,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 32,
+        "details": {
+          "project_code": "APM-2026-0009",
+          "removed_student_ids": [
+            157,
+            162
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 92,
+        "actor_id": 143,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 32,
+        "details": {
+          "title": "AI Autonomous Drone Platform 776492",
+          "project_code": "APM-2026-0009"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 93,
+        "actor_id": 134,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 143,
+        "details": {
+          "email": "prof_776492@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 13:39:38"
+      },
+      {
+        "id": 94,
+        "actor_id": 176,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 180,
+        "details": {
+          "email": "kiran_05860193@college.edu",
+          "rollNumber": "mca_05860193_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:00:58"
+      },
+      {
+        "id": 95,
+        "actor_id": 181,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 181,
+        "details": {
+          "email": "prof_058182@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:00:58"
+      },
+      {
+        "id": 96,
+        "actor_id": 171,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 181,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:00:59"
+      },
+      {
+        "id": 97,
+        "actor_id": 181,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 194,
+        "details": {
+          "email": "student1_058182@college.edu",
+          "rollNumber": "R0581821"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:00:59"
+      },
+      {
+        "id": 98,
+        "actor_id": 181,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 199,
+        "details": {
+          "email": "student2_058182@college.edu",
+          "rollNumber": "R0581822"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:00:59"
+      },
+      {
+        "id": 99,
+        "actor_id": 194,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 194,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 100,
+        "actor_id": 181,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 181,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 101,
+        "actor_id": 181,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 199,
+        "details": {
+          "student_email": "student2_058182@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 102,
+        "actor_id": 181,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 38,
+        "details": {
+          "project_code": "APM-2026-0009",
+          "removed_student_ids": [
+            194,
+            199
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 103,
+        "actor_id": 181,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 38,
+        "details": {
+          "title": "AI Autonomous Drone Platform 058182",
+          "project_code": "APM-2026-0009"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 104,
+        "actor_id": 171,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 181,
+        "details": {
+          "email": "prof_058182@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:00"
+      },
+      {
+        "id": 105,
+        "actor_id": 213,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 217,
+        "details": {
+          "email": "kiran_09299121@college.edu",
+          "rollNumber": "mca_09299121_10"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 106,
+        "actor_id": 219,
+        "action": "faculty_registered_pending_approval",
+        "target_type": "user",
+        "target_id": 219,
+        "details": {
+          "email": "prof_092628@college.edu",
+          "department": "Computer Science"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 107,
+        "actor_id": 204,
+        "action": "stage_submission_changes_requested",
+        "target_type": "stage_submission",
+        "target_id": 8,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 205
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 108,
+        "actor_id": 204,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 9,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 205
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 109,
+        "actor_id": 208,
+        "action": "faculty_status_changed_to_approved",
+        "target_type": "user",
+        "target_id": 219,
+        "details": {
+          "new_status": "approved",
+          "previous_status": "pending_approval"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 110,
+        "actor_id": 219,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 231,
+        "details": {
+          "email": "student1_092628@college.edu",
+          "rollNumber": "R0926281"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:33"
+      },
+      {
+        "id": 111,
+        "actor_id": 219,
+        "action": "teacher_created_student",
+        "target_type": "user",
+        "target_id": 236,
+        "details": {
+          "email": "student2_092628@college.edu",
+          "rollNumber": "R0926282"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 112,
+        "actor_id": 231,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 231,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 113,
+        "actor_id": 219,
+        "action": "password_reset_requested",
+        "target_type": "user",
+        "target_id": 219,
+        "details": null,
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 114,
+        "actor_id": 219,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 236,
+        "details": {
+          "student_email": "student2_092628@college.edu"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 115,
+        "actor_id": 219,
+        "action": "teacher_revoked_project_students",
+        "target_type": "project",
+        "target_id": 44,
+        "details": {
+          "project_code": "APM-2026-0009",
+          "removed_student_ids": [
+            231,
+            236
+          ]
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 116,
+        "actor_id": 219,
+        "action": "teacher_deleted_project",
+        "target_type": "project",
+        "target_id": 44,
+        "details": {
+          "title": "AI Autonomous Drone Platform 092628",
+          "project_code": "APM-2026-0009"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 117,
+        "actor_id": 208,
+        "action": "admin_deleted_faculty",
+        "target_type": "user",
+        "target_id": 219,
+        "details": {
+          "email": "prof_092628@college.edu",
+          "full_name": "Prof. Alan Turing"
+        },
+        "ip_address": "127.0.0.1",
+        "created_at": "2026-12-04 14:01:34"
+      },
+      {
+        "id": 118,
+        "actor_id": 1,
+        "action": "teacher_reset_student_password",
+        "target_type": "user",
+        "target_id": 3,
+        "details": {
+          "student_email": "rajkate2536@gmail.com"
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-04 14:48:25"
+      },
+      {
+        "id": 119,
+        "actor_id": 3,
+        "action": "mandatory_password_changed",
+        "target_type": "user",
+        "target_id": 3,
+        "details": null,
+        "ip_address": "::1",
+        "created_at": "2026-12-04 14:49:01"
+      },
+      {
+        "id": 120,
+        "actor_id": 1,
+        "action": "stage_submission_changes_requested",
+        "target_type": "stage_submission",
+        "target_id": 10,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 3
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-04 15:26:23"
+      },
+      {
+        "id": 121,
+        "actor_id": 1,
+        "action": "stage_submission_approved",
+        "target_type": "stage_submission",
+        "target_id": 10,
+        "details": {
+          "stage_name": "Synopsis",
+          "student_id": 3
+        },
+        "ip_address": "::1",
+        "created_at": "2026-12-04 15:27:59"
+      }
+    ],
+    "feedback": [
+      {
+        "id": 1,
+        "project_id": 7,
+        "teacher_id": 1,
+        "student_id": 5,
+        "comments": "oky",
+        "decision": "Rejected",
+        "created_at": "2026-12-01 21:43:59"
+      },
+      {
+        "id": 3,
+        "project_id": 13,
+        "teacher_id": 1,
+        "student_id": 53,
+        "comments": "rejected",
+        "decision": "Rejected",
+        "created_at": "2026-12-02 10:18:03"
+      },
+      {
+        "id": 4,
+        "project_id": 13,
+        "teacher_id": 1,
+        "student_id": 53,
+        "comments": "hjdur",
+        "decision": "Rejected",
+        "created_at": "2026-12-02 11:02:50"
+      }
+    ],
+    "password_reset_tokens": [
+      {
+        "id": 2,
+        "user_id": 3,
+        "token_hash": "ca4f3de639c7a1cf4b5910287ec122fd47bfc72d41f689e1c9939a744dfec0aa",
+        "expires_at": 1796065696083,
+        "used_at": null,
+        "created_at": "2026-12-01 00:23:16"
+      },
+      {
+        "id": 4,
+        "user_id": 3,
+        "token_hash": "745a640fcbc0a86027d3ba5d1964ef5e4271adf4dd8bbabca8c93aefd8724f9b",
+        "expires_at": 1796140399084,
+        "used_at": null,
+        "created_at": "2026-12-01 21:08:19"
+      }
+    ],
+    "progress_updates": [
+      {
+        "id": 3,
+        "project_id": 7,
+        "student_id": 5,
+        "progress": 25,
+        "status": "In Progress",
+        "remarks": "Student Evolution Tracker",
+        "created_at": "2026-12-01 21:42:03",
+        "request_id": "5de96e1d-f1a6-49f5-b566-ae6204ff3115"
+      },
+      {
+        "id": 5,
+        "project_id": 13,
+        "student_id": 53,
+        "progress": 10,
+        "status": "In Progress",
+        "remarks": "synopsis",
+        "created_at": "2026-12-02 10:17:17",
+        "request_id": "bcc2f357-5ce9-47c3-aa43-acb1ba1b10b0"
+      },
+      {
+        "id": 6,
+        "project_id": 13,
+        "student_id": 3,
+        "progress": 10,
+        "status": "In Progress",
+        "remarks": "Approve",
+        "created_at": "2026-12-02 10:36:36",
+        "request_id": "46d09e03-4d9e-49b5-86a1-6cbb4f8b49bd"
+      },
+      {
+        "id": 7,
+        "project_id": 13,
+        "student_id": 53,
+        "progress": 25,
+        "status": "In Progress",
+        "remarks": "design",
+        "created_at": "2026-12-02 11:02:02",
+        "request_id": "b6951079-f45f-411e-851c-f81eb68ca494"
+      },
+      {
+        "id": 15,
+        "project_id": 13,
+        "student_id": 3,
+        "progress": 11,
+        "status": "In Progress",
+        "remarks": "Auto-updated after faculty approved stage: Synopsis",
+        "created_at": "2026-12-04 15:27:59",
+        "request_id": "stage-auto-10-1796378279871"
+      }
+    ],
+    "project_members": [
+      {
+        "id": 1,
+        "project_id": 1,
+        "student_id": 2,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-11-30 22:32:40"
+      },
+      {
+        "id": 7,
+        "project_id": 5,
+        "student_id": 4,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-01 21:04:57"
+      },
+      {
+        "id": 10,
+        "project_id": 7,
+        "student_id": 5,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-01 21:13:01"
+      },
+      {
+        "id": 17,
+        "project_id": 13,
+        "student_id": 53,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-02 10:18:24"
+      },
+      {
+        "id": 18,
+        "project_id": 13,
+        "student_id": 3,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-02 10:18:24"
+      },
+      {
+        "id": 19,
+        "project_id": 14,
+        "student_id": 55,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-02 11:07:26"
+      },
+      {
+        "id": 32,
+        "project_id": 26,
+        "student_id": 4,
+        "membership_status": "active",
+        "contribution_notes": null,
+        "assigned_at": "2026-12-02 22:23:04"
+      }
+    ],
+    "project_stages": [
+      {
+        "id": 56,
+        "project_id": 13,
+        "stage_name": "Project Selection",
+        "description": "Selection and approval of the academic project topic.",
+        "stage_order": 1,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 57,
+        "project_id": 13,
+        "stage_name": "Synopsis",
+        "description": "Preparation of project introduction, objectives, problem statement and scope.",
+        "stage_order": 2,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 58,
+        "project_id": 13,
+        "stage_name": "Requirement Analysis",
+        "description": "Identification of functional and non-functional requirements.",
+        "stage_order": 3,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 59,
+        "project_id": 13,
+        "stage_name": "DFD",
+        "description": "Preparation of context diagram and Data Flow Diagrams.",
+        "stage_order": 4,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 60,
+        "project_id": 13,
+        "stage_name": "System Design",
+        "description": "Preparation of UML diagrams, ER diagrams, database design and system architecture.",
+        "stage_order": 5,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 61,
+        "project_id": 13,
+        "stage_name": "Documentation",
+        "description": "Preparation and updating of project documentation.",
+        "stage_order": 6,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 62,
+        "project_id": 13,
+        "stage_name": "Implementation",
+        "description": "Actual coding and development of the project.",
+        "stage_order": 7,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 63,
+        "project_id": 13,
+        "stage_name": "Testing",
+        "description": "Testing the application, preparing test cases and fixing errors.",
+        "stage_order": 8,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 64,
+        "project_id": 13,
+        "stage_name": "Final Submission",
+        "description": "Final project report, source code and presentation submission.",
+        "stage_order": 9,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:13:12",
+        "updated_at": "2026-12-02 22:13:12"
+      },
+      {
+        "id": 65,
+        "project_id": 26,
+        "stage_name": "Project Selection",
+        "description": "Selection and approval of the academic project topic.",
+        "stage_order": 1,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 66,
+        "project_id": 26,
+        "stage_name": "Synopsis",
+        "description": "Preparation of project introduction, objectives, problem statement and scope.",
+        "stage_order": 2,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 67,
+        "project_id": 26,
+        "stage_name": "Requirement Analysis",
+        "description": "Identification of functional and non-functional requirements.",
+        "stage_order": 3,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 68,
+        "project_id": 26,
+        "stage_name": "DFD",
+        "description": "Preparation of context diagram and Data Flow Diagrams.",
+        "stage_order": 4,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 69,
+        "project_id": 26,
+        "stage_name": "System Design",
+        "description": "Preparation of UML diagrams, ER diagrams, database design and system architecture.",
+        "stage_order": 5,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 70,
+        "project_id": 26,
+        "stage_name": "Documentation",
+        "description": "Preparation and updating of project documentation.",
+        "stage_order": 6,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 71,
+        "project_id": 26,
+        "stage_name": "Implementation",
+        "description": "Actual coding and development of the project.",
+        "stage_order": 7,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 72,
+        "project_id": 26,
+        "stage_name": "Testing",
+        "description": "Testing the application, preparing test cases and fixing errors.",
+        "stage_order": 8,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:23",
+        "updated_at": "2026-12-02 22:22:23"
+      },
+      {
+        "id": 73,
+        "project_id": 26,
+        "stage_name": "Final Submission",
+        "description": "Final project report, source code and presentation submission.",
+        "stage_order": 9,
+        "is_active": 1,
+        "created_at": "2026-12-02 22:22:24",
+        "updated_at": "2026-12-02 22:22:24"
+      }
+    ],
+    "projects": [
+      {
+        "id": 1,
+        "project_code": "APM-2026-0001",
+        "title": "Notice Board Management System",
+        "description": "Manages college events",
+        "deadline": "2026-12-10",
+        "teacher_id": 1,
+        "project_status": "Active",
+        "evaluation_status": "Pending",
+        "overall_progress": 0,
+        "created_at": "2026-11-30 22:32:34"
+      },
+      {
+        "id": 5,
+        "project_code": "APM-2026-0004",
+        "title": "Complaint Management System",
+        "description": "It manages Complaint from customre",
+        "deadline": "2026-12-10",
+        "teacher_id": 10,
+        "project_status": "Active",
+        "evaluation_status": "Pending",
+        "overall_progress": 0,
+        "created_at": "2026-12-01 21:04:46"
+      },
+      {
+        "id": 7,
+        "project_code": "APM-2026-0005",
+        "title": "Student Evolution Tracker",
+        "description": "Student Evolution Tracker",
+        "deadline": "2026-12-10",
+        "teacher_id": 1,
+        "project_status": "Active",
+        "evaluation_status": "Rejected",
+        "overall_progress": 0,
+        "created_at": "2026-12-01 21:12:28"
+      },
+      {
+        "id": 13,
+        "project_code": "APM-2026-0006",
+        "title": "Project Management System",
+        "description": "Project Management System",
+        "deadline": "2026-12-10",
+        "teacher_id": 1,
+        "project_status": "Active",
+        "evaluation_status": "Rejected",
+        "overall_progress": 11,
+        "created_at": "2026-12-02 10:06:08"
+      },
+      {
+        "id": 14,
+        "project_code": "APM-2026-0007",
+        "title": "Smart College Complaint System",
+        "description": "College Complaint System",
+        "deadline": "2026-12-10",
+        "teacher_id": 54,
+        "project_status": "Active",
+        "evaluation_status": "Pending",
+        "overall_progress": 0,
+        "created_at": "2026-12-02 11:05:49"
+      },
+      {
+        "id": 26,
+        "project_code": "APM-2026-0008",
+        "title": "Complaint Management System",
+        "description": "Complaint Management System",
+        "deadline": "2026-12-10",
+        "teacher_id": 1,
+        "project_status": "Active",
+        "evaluation_status": "Pending",
+        "overall_progress": 0,
+        "created_at": "2026-12-02 22:22:23"
+      }
+    ],
+    "stage_status_history": [
+      {
+        "id": 5,
+        "project_stage_id": 56,
+        "student_id": 53,
+        "submission_id": 3,
+        "previous_status": "Not Started",
+        "new_status": "Submitted for Review",
+        "changed_by": 53,
+        "remarks": null,
+        "changed_at": "2026-12-02 22:15:40"
+      },
+      {
+        "id": 6,
+        "project_stage_id": 56,
+        "student_id": 53,
+        "submission_id": 3,
+        "previous_status": "Submitted for Review",
+        "new_status": "Approved",
+        "changed_by": 1,
+        "remarks": "Faculty marked submission as Approved",
+        "changed_at": "2026-12-02 22:16:36"
+      },
+      {
+        "id": 7,
+        "project_stage_id": 65,
+        "student_id": 4,
+        "submission_id": 4,
+        "previous_status": "Not Started",
+        "new_status": "Submitted for Review",
+        "changed_by": 4,
+        "remarks": null,
+        "changed_at": "2026-12-02 22:34:02"
+      },
+      {
+        "id": 8,
+        "project_stage_id": 65,
+        "student_id": 4,
+        "submission_id": 4,
+        "previous_status": "Submitted for Review",
+        "new_status": "Approved",
+        "changed_by": 1,
+        "remarks": "Faculty marked submission as Approved",
+        "changed_at": "2026-12-02 22:35:39"
+      },
+      {
+        "id": 9,
+        "project_stage_id": 57,
+        "student_id": 53,
+        "submission_id": 5,
+        "previous_status": "Not Started",
+        "new_status": "Submitted for Review",
+        "changed_by": 53,
+        "remarks": "ok",
+        "changed_at": "2026-12-04 13:29:03"
+      },
+      {
+        "id": 10,
+        "project_stage_id": 57,
+        "student_id": 53,
+        "submission_id": 5,
+        "previous_status": "Submitted for Review",
+        "new_status": "Approved",
+        "changed_by": 1,
+        "remarks": "ok, start project",
+        "changed_at": "2026-12-04 13:30:40"
+      },
+      {
+        "id": 19,
+        "project_stage_id": 57,
+        "student_id": 3,
+        "submission_id": 10,
+        "previous_status": "Not Started",
+        "new_status": "Submitted for Review",
+        "changed_by": 3,
+        "remarks": "ok",
+        "changed_at": "2026-12-04 14:51:19"
+      },
+      {
+        "id": 20,
+        "project_stage_id": 57,
+        "student_id": 3,
+        "submission_id": 10,
+        "previous_status": "Submitted for Review",
+        "new_status": "Changes Requested",
+        "changed_by": 1,
+        "remarks": "okkk",
+        "changed_at": "2026-12-04 15:26:23"
+      },
+      {
+        "id": 21,
+        "project_stage_id": 57,
+        "student_id": 3,
+        "submission_id": 10,
+        "previous_status": "Changes Requested",
+        "new_status": "Approved",
+        "changed_by": 1,
+        "remarks": "okkk",
+        "changed_at": "2026-12-04 15:27:59"
+      }
+    ],
+    "stage_submission_files": [
+      {
+        "id": 3,
+        "submission_id": 3,
+        "original_filename": "1st Presentation.docx",
+        "stored_filename": "968eb27f164242afa141524db79cf507.docx",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\968eb27f164242afa141524db79cf507.docx",
+        "file_size": 25854,
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "uploaded_at": "2026-12-02 22:15:40"
+      },
+      {
+        "id": 4,
+        "submission_id": 4,
+        "original_filename": "Academic_Project_Management_Documentation.docx",
+        "stored_filename": "e273cc874f544f478bdf020735415aed.docx",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\e273cc874f544f478bdf020735415aed.docx",
+        "file_size": 459597,
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "uploaded_at": "2026-12-02 22:34:02"
+      },
+      {
+        "id": 5,
+        "submission_id": 5,
+        "original_filename": "Synopsis.pdf",
+        "stored_filename": "a820d73b1ae84f4fba1bbbf9ac0a1bb2.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\a820d73b1ae84f4fba1bbbf9ac0a1bb2.pdf",
+        "file_size": 949502,
+        "mime_type": "application/pdf",
+        "uploaded_at": "2026-12-04 13:29:03"
+      },
+      {
+        "id": 10,
+        "submission_id": 10,
+        "original_filename": "Synopsis.pdf",
+        "stored_filename": "3553fb2f989d4e85b4c0e5f4502684e1.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\3553fb2f989d4e85b4c0e5f4502684e1.pdf",
+        "file_size": 949502,
+        "mime_type": "application/pdf",
+        "uploaded_at": "2026-12-04 14:51:19"
+      }
+    ],
+    "stage_submissions": [
+      {
+        "id": 3,
+        "project_stage_id": 56,
+        "student_id": 53,
+        "submission_version": 1,
+        "status": "Approved",
+        "remarks": null,
+        "submitted_at": "2026-12-02 22:15:40",
+        "reviewed_at": "2026-12-02 22:16:36",
+        "reviewed_by": 1,
+        "faculty_feedback": null
+      },
+      {
+        "id": 4,
+        "project_stage_id": 65,
+        "student_id": 4,
+        "submission_version": 1,
+        "status": "Approved",
+        "remarks": null,
+        "submitted_at": "2026-12-02 22:34:02",
+        "reviewed_at": "2026-12-02 22:35:39",
+        "reviewed_by": 1,
+        "faculty_feedback": null
+      },
+      {
+        "id": 5,
+        "project_stage_id": 57,
+        "student_id": 53,
+        "submission_version": 1,
+        "status": "Approved",
+        "remarks": "ok",
+        "submitted_at": "2026-12-04 13:29:03",
+        "reviewed_at": "2026-12-04 13:30:40",
+        "reviewed_by": 1,
+        "faculty_feedback": "ok, start project"
+      },
+      {
+        "id": 10,
+        "project_stage_id": 57,
+        "student_id": 3,
+        "submission_version": 1,
+        "status": "Approved",
+        "remarks": "ok",
+        "submitted_at": "2026-12-04 14:51:19",
+        "reviewed_at": "2026-12-04 15:27:59",
+        "reviewed_by": 1,
+        "faculty_feedback": "okkk"
+      }
+    ],
+    "student_stage_progress": [
+      {
+        "id": 2,
+        "project_stage_id": 56,
+        "student_id": 53,
+        "current_status": "Approved",
+        "latest_submission_id": 3,
+        "updated_at": "2026-12-02 22:16:36"
+      },
+      {
+        "id": 3,
+        "project_stage_id": 65,
+        "student_id": 4,
+        "current_status": "Approved",
+        "latest_submission_id": 4,
+        "updated_at": "2026-12-02 22:35:39"
+      },
+      {
+        "id": 4,
+        "project_stage_id": 57,
+        "student_id": 53,
+        "current_status": "Approved",
+        "latest_submission_id": 5,
+        "updated_at": "2026-12-04 13:30:40"
+      },
+      {
+        "id": 7,
+        "project_stage_id": 57,
+        "student_id": 3,
+        "current_status": "Approved",
+        "latest_submission_id": 10,
+        "updated_at": "2026-12-04 15:27:59"
+      }
+    ],
+    "tasks": [],
+    "update_challenges": [
+      {
+        "id": 2,
+        "student_id": 5,
+        "project_id": 7,
+        "nonce_hash": "f29906e504594eb021afeb5f5770c08e1460a24f084b3d5da60457d570821908",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796140113413,
+        "consumed_at_epoch": null,
+        "created_at_epoch": 1796139813413,
+        "created_at": "2026-12-01 21:13:33"
+      },
+      {
+        "id": 4,
+        "student_id": 5,
+        "project_id": 7,
+        "nonce_hash": "dd342a6cfb5528d91ec6bf56e223e7d9560bb67fc3773f29cea9065ec24c9732",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796141807773,
+        "consumed_at_epoch": 1796141522971,
+        "created_at_epoch": 1796141507773,
+        "created_at": "2026-12-01 21:41:47"
+      },
+      {
+        "id": 6,
+        "student_id": 53,
+        "project_id": 13,
+        "nonce_hash": "7098d2ec5cdb5facdabd5401da6d4df8e766b8f83035675f997e84f81ddeed4b",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796187113120,
+        "consumed_at_epoch": 1796186837134,
+        "created_at_epoch": 1796186813120,
+        "created_at": "2026-12-02 10:16:53"
+      },
+      {
+        "id": 7,
+        "student_id": 3,
+        "project_id": 13,
+        "nonce_hash": "fa9a23fb08704ba7d8e2ab95b4c53067c7e0556aa264e32be525155a8b8e09f5",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796188274939,
+        "consumed_at_epoch": 1796187996599,
+        "created_at_epoch": 1796187974939,
+        "created_at": "2026-12-02 10:36:14"
+      },
+      {
+        "id": 8,
+        "student_id": 53,
+        "project_id": 13,
+        "nonce_hash": "1ea23ea3984479ef3a4e59e7b09087406a8bffeeffb3abcb546995e7f0c512ed",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796189795016,
+        "consumed_at_epoch": 1796189521290,
+        "created_at_epoch": 1796189495016,
+        "created_at": "2026-12-02 11:01:35"
+      },
+      {
+        "id": 14,
+        "student_id": 5,
+        "project_id": 7,
+        "nonce_hash": "78ff8af80d380c48e1a15ad6320c59265c444b8742afdab8b9cfa9fed41f6dd2",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796229990736,
+        "consumed_at_epoch": null,
+        "created_at_epoch": 1796229690736,
+        "created_at": "2026-12-02 22:11:30"
+      },
+      {
+        "id": 15,
+        "student_id": 53,
+        "project_id": 13,
+        "nonce_hash": "79670a2efb894981c8438e995abbb7e31ec9fc5f655f31cb2089434680aec0e7",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796230194998,
+        "consumed_at_epoch": 1796229932203,
+        "created_at_epoch": 1796229894998,
+        "created_at": "2026-12-02 22:14:54"
+      },
+      {
+        "id": 16,
+        "student_id": 4,
+        "project_id": 26,
+        "nonce_hash": "817b5560abae5bbea61924497d2c8b68e95af4723ea947c1dc10b65900487d2d",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796231322608,
+        "consumed_at_epoch": 1796231042329,
+        "created_at_epoch": 1796231022608,
+        "created_at": "2026-12-02 22:33:42"
+      },
+      {
+        "id": 17,
+        "student_id": 53,
+        "project_id": 13,
+        "nonce_hash": "f23a6c3fffacd8dc7bfd6c9ee9149fe576cda1f35365d02982f60c9c4a028b35",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796371303186,
+        "consumed_at_epoch": null,
+        "created_at_epoch": 1796371003186,
+        "created_at": "2026-12-04 13:26:43"
+      },
+      {
+        "id": 18,
+        "student_id": 53,
+        "project_id": 13,
+        "nonce_hash": "70ff01da6fbf9fe09a3f9a142fd02d8ed59fb45cc1de53df8c0a63e07669881c",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796371388210,
+        "consumed_at_epoch": 1796371142654,
+        "created_at_epoch": 1796371088210,
+        "created_at": "2026-12-04 13:28:08"
+      },
+      {
+        "id": 28,
+        "student_id": 3,
+        "project_id": 13,
+        "nonce_hash": "7a4ddda8a40cf714dfe0178134b3769f3351e0c7712e96343e8885e0a58ac630",
+        "purpose": "progress_update",
+        "expires_at_epoch": 1796376307740,
+        "consumed_at_epoch": 1796376077515,
+        "created_at_epoch": 1796376007740,
+        "created_at": "2026-12-04 14:50:07"
+      }
+    ],
+    "uploaded_files": [
+      {
+        "id": 2,
+        "project_id": 7,
+        "student_id": 5,
+        "original_filename": "Task9 report.pdf",
+        "stored_filename": "c90d3df5549840489d5941ac37d4a31c.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\c90d3df5549840489d5941ac37d4a31c.pdf",
+        "file_size": 359341,
+        "uploaded_at": "2026-12-01 21:42:11"
+      },
+      {
+        "id": 4,
+        "project_id": 13,
+        "student_id": 53,
+        "original_filename": "Resume-v6.pdf",
+        "stored_filename": "8c4ab9a04b0244a58a6ea7b6c135a7f3.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\8c4ab9a04b0244a58a6ea7b6c135a7f3.pdf",
+        "file_size": 147415,
+        "uploaded_at": "2026-12-02 10:16:37"
+      },
+      {
+        "id": 5,
+        "project_id": 13,
+        "student_id": 3,
+        "original_filename": "Synopsis.pdf",
+        "stored_filename": "a83375e1a9124153b8d7d8c0bd156a83.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\a83375e1a9124153b8d7d8c0bd156a83.pdf",
+        "file_size": 656823,
+        "uploaded_at": "2026-12-02 10:35:55"
+      },
+      {
+        "id": 6,
+        "project_id": 13,
+        "student_id": 53,
+        "original_filename": "Synopsis.pdf",
+        "stored_filename": "0df36283e9b040968d2a6584b03a98ba.pdf",
+        "file_path": "D:\\MCA\\Project\\Code\\server\\uploads\\0df36283e9b040968d2a6584b03a98ba.pdf",
+        "file_size": 656823,
+        "uploaded_at": "2026-12-02 11:01:16"
+      }
+    ],
+    "users": [
+      {
+        "id": 1,
+        "full_name": "Dr. Poonam Sawant",
+        "roll_number": null,
+        "department": null,
+        "email": "poonam25m@gmail.com",
+        "mobile_number": "+919604160594",
+        "password_hash": "$2a$10$Ml1jlxS4N/Sq8ttioubRc.UqkfJYrNLUvWi/aoFq3gHNNMrzwNj6K",
+        "firebase_uid": null,
+        "phone_verified": 1,
+        "role": "teacher",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-11-30 22:12:43"
+      },
+      {
+        "id": 2,
+        "full_name": "Charan Tanaji Pawar",
+        "roll_number": "26206",
+        "department": null,
+        "email": "pawarcharan0109@gmail.com",
+        "mobile_number": "+919975468123",
+        "password_hash": "$2a$10$EnEzscNWIrGilSkhVBgG8eIWO0eD6OuIEkS7TV.Z8FnQJGXDNzqf.",
+        "firebase_uid": null,
+        "phone_verified": 0,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-11-30 22:27:33"
+      },
+      {
+        "id": 3,
+        "full_name": "Rajnandan Umesh Kate",
+        "roll_number": "26226",
+        "department": "",
+        "email": "rajkate2536@gmail.com",
+        "mobile_number": "+917588370422",
+        "password_hash": "$2a$10$K/SzAnG2wdviMkSjf4FnAOA.UfuUsvYpkYBc/Lrx7uiB7VzvGlyuK",
+        "firebase_uid": "ojVHWvfAeidifhXqFcrgfSIYoyp1",
+        "phone_verified": 1,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-11-30 22:28:29"
+      },
+      {
+        "id": 4,
+        "full_name": "Anshul Pravin Gupta",
+        "roll_number": "26104",
+        "department": null,
+        "email": "anshul.p.gupta2005@gmail.com",
+        "mobile_number": "+917276521163",
+        "password_hash": "$2a$10$1CgluESjMfFHtYtexYAiuOoKnWXc.3nv95zXCU7Y.wih9qtwIVDfO",
+        "firebase_uid": "v8rH7Y1kQEe3L3MGgqBiluifmeD3",
+        "phone_verified": 1,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-11-30 22:29:33"
+      },
+      {
+        "id": 5,
+        "full_name": "Vivek Pramod More",
+        "roll_number": "26144",
+        "department": null,
+        "email": "vivekmore44@gmail.com",
+        "mobile_number": "+917887975603",
+        "password_hash": "$2a$10$FCz1SA48cD55AyiKAGyjcOTaqFJXAvATHK5/z379XsgD2jAqLXDp6",
+        "firebase_uid": "EUprMVHGSPNpOXptRr9thbBILAY2",
+        "phone_verified": 1,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-11-30 22:31:31"
+      },
+      {
+        "id": 10,
+        "full_name": "Dr. Rajesh Gavali",
+        "roll_number": null,
+        "department": "MCA",
+        "email": "rajeshgawali@sinhgad.edu",
+        "mobile_number": "+919422321615",
+        "password_hash": "$2a$10$641YfF.Nj2tFqyp4hBPkLOyV7NBAFZruCjDsEyKNPQ7xb4XHCJ6LW",
+        "firebase_uid": null,
+        "phone_verified": 1,
+        "role": "teacher",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-12-01 00:27:20"
+      },
+      {
+        "id": 11,
+        "full_name": "admin",
+        "roll_number": null,
+        "department": null,
+        "email": "admin@gmail.com",
+        "mobile_number": "+918446511816",
+        "password_hash": "$2a$10$tSTqK/ZRKSdNUQo9Oywy2O6VloX6QjB6WIo3wC6koIiw/81/3GGkG",
+        "firebase_uid": null,
+        "phone_verified": 1,
+        "role": "admin",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-12-01 00:35:46"
+      },
+      {
+        "id": 53,
+        "full_name": "Rushikesh Sunil Gaikwad",
+        "roll_number": "26129",
+        "department": "",
+        "email": "gaikwadrushikesh557@gmail.com",
+        "mobile_number": "+918767000615",
+        "password_hash": "$2a$10$2qOaxeN.bXhnA/ln827Q/eE5OIP9c4RdAreiRUXWOTVcfzfY3uoii",
+        "firebase_uid": "ueO2VrwchJV9CNYRD2Djz44uDD63",
+        "phone_verified": 1,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-12-02 10:05:26"
+      },
+      {
+        "id": 54,
+        "full_name": "Dr. Navnath Choudhari",
+        "roll_number": null,
+        "department": "MCA",
+        "email": "navnath@gmail.com",
+        "mobile_number": "+919766117311",
+        "password_hash": "$2a$10$CLO4W9xB6mFk5ME317O5be73l0VKWI6CFSSuteF9fmoBDKKYbaGxG",
+        "firebase_uid": null,
+        "phone_verified": 1,
+        "role": "teacher",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-12-02 11:04:54"
+      },
+      {
+        "id": 55,
+        "full_name": "Shreya Sanjay Divekar",
+        "roll_number": "26235",
+        "department": "MCA",
+        "email": "divekarshreya@gmail.com",
+        "mobile_number": "+917249523472",
+        "password_hash": "$2a$10$op7lPIooixbbthLaHu6KzurZxk/5Vu3QrifzWdtB3kbpsLtxFQv1y",
+        "firebase_uid": "gcrZkzoEm0TnmrOtuP2GwHyHPjP2",
+        "phone_verified": 1,
+        "role": "student",
+        "account_status": "approved",
+        "must_change_password": 0,
+        "is_active": 1,
+        "created_at": "2026-12-02 11:07:16"
+      }
+    ]
+  }
+}
